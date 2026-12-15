@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -30,10 +33,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-548f0de9bf9c5c359cda56720317cbfd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f2f38b95931206167cedcc0ee5fee726.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -52,7 +56,7 @@ ul.task-list li input[type="checkbox"] {
 <script async="" data-id="101261731" src="//static.getclicky.com/js"></script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -83,18 +87,18 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Aditya Mahajan</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -151,7 +155,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -183,12 +187,6 @@ Arka Ian Goswami
 <li>
 Reza Pourmohammadi Najafabadi (supervisor: Peter Caines)
 </li>
-<li>
-Reza Alvandi (co-supervisor: Peter Caines)
-</li>
-<li>
-Phuc Nguyen (supervisor: Pierre L’Ecuyer)
-</li>
 </ul>
 </div>
 <div class="figure">
@@ -214,7 +212,7 @@ Amit Sinha, Apr 2026. <em>Planning and learning for agent-state based policies i
 Borna Sayedana (co-supervisor: Prof.&nbsp;Peter Caines), Apr 2025. <em>Learning, Control and Concentration of Cumulative Rewards in MDPs and Markov Jump Systems</em>.
 </li>
 <li>
-Raihan Seraj (co-supervisor: Prof.&nbsp;Jerome Le Ny), Apr 2025. <em>Dynamic modeling of mental workload and fatigue-aware decision referals in human-automation teams</em>.
+Raihan Seraj (co-supervisor: Prof.&nbsp;Jerome Le Ny), Apr 2025. <em>Dynamic modeling of mental workload and fatigue-aware decision referrals in human-automation teams</em>.
 </li>
 <li>
 Nima Akbarzadeh, Aug 2022. <em>Restless multi-armed bandits: Indexability, Whittle Index Computation, and Learning</em>.
@@ -240,6 +238,12 @@ Graduated Master’s Students
 </h2>
 <div class="tight">
 <ul>
+<li>
+Reza Alvandi (co-supervisor: Peter Caines), Dec 2026. <em>Confidence intervals for the return process in Markov decision processes</em>.
+</li>
+<li>
+Phuc Nguyen (supervisor: Pierre L’Ecuyer), Aug 2026. <em>Stochastic Approximation in Asynchronous Deep Learning</em>.
+</li>
 <li>
 Edwin Meriaux, Sep 2024. <em>Robust shortest path with local information revelation</em>.
 </li>
@@ -309,6 +313,9 @@ Prokopis Prokopiou (supervisor: Prof.&nbsp;Peter Caines), Aug 2014. <em>An estim
 
 
 </main> <!-- /main -->
+<script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 
 
