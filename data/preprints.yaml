@@ -1,5 +1,13 @@
+- index     : 53
+  title     : "Stochastic Approximation with Delayed Updates: Empirical Case Study and Delay-Tolerant Newton Conjugate Gradient Method"
+  authors   :
+    - Phuc Nguyen
+    - Aditya Mahajan
+    - Silviu-Iulian Niculescu
+  date      : Oct 2026
+
 - index     : 52
-  title     : "Vector generalizations of the Robbins-Siegmun theorem and stochastic gradient descent with delays"
+  title     : "Vector generalizations of the Robbins-Siegmund theorem and stochastic gradient descent with delays"
   authors   :
     - Aditya Mahajan
     - Silviu I Niculescu

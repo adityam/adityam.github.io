@@ -8,6 +8,7 @@
   conference: IEEE Conference on Decision and Control (CDC)
   location  : Honolulu, USA
   date      : Dec 2026
+  pdf       : projects/mdp/conference/2026-cdc.pdf
 
 - index     : 78
   title     : "Stochastic approximation with delayed updates: Asynchronous Machine Learning Algorithms study"
@@ -17,7 +18,7 @@
     - Aditya Mahajan
   conference: Modeling, Estimation and Control Conference (MECC)
   location  : Phoenix, USA
-  date      : Oct 2025
+  date      : Oct 2026
   pdf       : projects/stochastic-approximation/conference/2026-mecc.pdf
 
 - index     : 77
@@ -30,7 +31,7 @@
   location  : Rio de Janeiro, Brazil
   date      : Dec 2025
   pdf       : projects/linear-systems/conference/2025-cdc.pdf
-  slides    : projectslinear-systems/slides/25-cdc.pdf
+  slides    : projects/linear-systems/slides/25-cdc.pdf
 
 - index     : 76
   title     : "Convergence of regularized agent-state based Q-learning in POMDPs"
