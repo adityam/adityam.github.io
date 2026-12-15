@@ -21,12 +21,6 @@ Arka Ian Goswami
 <li>
 Reza Pourmohammadi Najafabadi (supervisor: Peter Caines)
 </li>
-<li>
-Reza Alvandi (co-supervisor: Peter Caines)
-</li>
-<li>
-Phuc Nguyen (supervisor: Pierre L'Ecuyer)
-</li>
 </ul>
 </div>
 <div class="figure">
@@ -46,7 +40,7 @@ Amit Sinha, Apr 2026. <em>Planning and learning for agent-state based policies i
 Borna Sayedana (co-supervisor: Prof. Peter Caines), Apr 2025. <em>Learning, Control and Concentration of Cumulative Rewards in MDPs and  Markov Jump Systems</em>.
 </li>
 <li>
-Raihan Seraj (co-supervisor: Prof. Jerome Le Ny), Apr 2025. <em>Dynamic modeling of mental workload and fatigue-aware decision referals in human-automation teams</em>.
+Raihan Seraj (co-supervisor: Prof. Jerome Le Ny), Apr 2025. <em>Dynamic modeling of mental workload and fatigue-aware decision referrals in human-automation teams</em>.
 </li>
 <li>
 Nima Akbarzadeh, Aug 2022. <em>Restless multi-armed bandits: Indexability, Whittle Index Computation, and Learning</em>.
@@ -70,6 +64,12 @@ Chuangshen Dong (supervisor: Prof. Haibo Zeng), Apr 2016. <em>Greener Cyber Phys
 <h2>Graduated Master's Students</h2>
 <div class="tight">
 <ul>
+<li>
+Reza Alvandi (co-supervisor: Peter Caines), Dec 2026. <em>Confidence intervals for the return process in Markov decision processes</em>.
+</li>
+<li>
+Phuc Nguyen (supervisor: Pierre L'Ecuyer), Aug 2026. <em>Stochastic Approximation in Asynchronous Deep Learning</em>.
+</li>
 <li>
 Edwin Meriaux, Sep 2024. <em>Robust shortest path with local information revelation</em>.
 </li>
