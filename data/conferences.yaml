@@ -9,6 +9,7 @@
   location  : Honolulu, USA
   date      : Dec 2026
   pdf       : projects/mdp/conference/2026-cdc.pdf
+  slides    : projects/mdp/slides/26-cdc.pdf
 
 - index     : 78
   title     : "Stochastic approximation with delayed updates: Asynchronous Machine Learning Algorithms study"
